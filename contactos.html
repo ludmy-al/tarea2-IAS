@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <!--el proposito de esta parte es solicitar al usuario algunos datos en casos que necesiten algun tipo de información en especifico-->
+
+  <div class="container">
+  <body>
+    <header>
+      <div>
+        <nav id="menu-principal">
+          <!--Navegacion-->
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sobre-ias.html">Sobre el IAS</a></li>
+            <li><a href="servicios.html">funciones</a></li>
+            <li><a href="contactos.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+      <title>Instituto de Asistencia Social - IAS</title>
+      <sub-title>Organismo de Contol de Juegos de Azar-Formosa</sub-title>
+    </header>
+
+    <main>
+      <h2>Contacto</h2>
+      <section>
+        <h3>
+          Dirección:
+          <a><addres>Belgrano 798, Formosa, 3600 Formosa</addres></a>
+        </h3>
+        <h3>
+          Teléfono:
+          <a>3704935202</a>
+        </h3>
+        <h3>
+          Correo electrónico:
+          <a><href>IAS@gmail.com</href></a>
+        </h3>
+      </section>
+      <!--este formulario sirve para que el usurio ingrese datos y el establecimiento le pueda comunicar aquella información que necesite-->
+     
+      <form id="formulario-contacto">
+        <!-- Campo Nombre -->
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre">
+
+        <!-- Campo Email -->
+        <label for="correo">Correo:</label>
+        <input type="email" id="correo" name="correo">
+
+        <!-- Campo Teléfono -->
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono">
+
+        <!-- Campo Motivo de consulta -->
+        <label for="motivo">Motivo de consulta:</label>
+        <select id="motivo" name="motivo">
+          <option value="">Seleccione una opción</option>
+          <option value="informacion">Solicitud de información</option>
+          <option value="soporte">Soporte técnico</option>
+          <option value="otros">Otros</option>
+        </select>
+
+        <!-- Campo Mensaje -->
+        <label for="mensaje">Mensaje:</label>
+        <textarea
+          id="mensaje"
+          name="mensaje"
+        ></textarea>
+
+        <!-- Botón de envío -->
+        <button type="submit">Enviar</button>
+      </form>
+    </main>
+
+    <div id="section-figure">
+      <figure>
+        <img
+          src="asset/img/Captura de pantalla 2026-04-06 121631.png"
+          alt="UBICACIÓN DEL IAS"
+        />
+      </figure>
+      <figcaption>UBICACIÓN DEL IAS</figcaption>
+    </div>
+
+    <footer>
+      <!--Pie de Pagina-->
+      <p>&copy copyright IAS 2026</p>
+    </footer>
+  </body>
+  </div>
+</html>
